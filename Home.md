@@ -6,7 +6,11 @@ Nicolás Londoño - 201821364 - [n.londonoc@uniandes.edu.co](n.londonoc@uniandes
 ### Contents:
 
 Brainstorming:
+
 Business Questions:
+
 Artifacts:
+
 Design:
+
 Implementation Diagrams:

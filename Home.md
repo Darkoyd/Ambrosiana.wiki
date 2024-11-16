@@ -4,3 +4,9 @@ Developed by:
 Nicolás Londoño - 201821364 - [n.londonoc@uniandes.edu.co](n.londonoc@uniandes.edu.co) - Darkoyd
 
 ### Contents:
+
+Brainstorming:
+Business Questions:
+Artifacts:
+Design:
+Implementation Diagrams:

@@ -7,7 +7,7 @@ Nicolás Londoño - 201821364 - [n.londonoc@uniandes.edu.co](n.londonoc@uniandes
 
 Brainstorming: [Link](https://github.com/Darkoyd/Ambrosiana/wiki/Brainstorming)
 
-Business Questions:
+Business Questions: [Link]{https://github.com/Darkoyd/Ambrosiana/wiki/Business-Questions}
 
 Artifacts:
 

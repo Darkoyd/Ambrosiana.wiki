@@ -14,6 +14,6 @@ Here are the business questions for Ambrosiana.
 * How many books are sold in a day?
 * How many users are posting book listings in a day?
 
-# Type 4: Benefits from data
+## Type 4: Benefits from data
 * Where are the majority of users searching for books?
 * What are the preferences of the top users?

@@ -9,8 +9,13 @@ Brainstorming: [Link](https://github.com/Darkoyd/Ambrosiana/wiki/Brainstorming)
 
 Business Questions: [Link](https://github.com/Darkoyd/Ambrosiana/wiki/Business-Questions)
 
-Artifacts:
+Artefacts:
 
 Design:
 
 Implementation Diagrams:
+
+### Sprint Deliverables
+Sprint 2:
+Sprint 3:
+Sprint 4:

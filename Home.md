@@ -16,6 +16,9 @@ Design:
 Implementation Diagrams:
 
 ### Sprint Deliverables
-Sprint 2:
-Sprint 3:
+
+Sprint 2: [Link](https://github.com/Darkoyd/Ambrosiana/wiki/Sprint-2)
+
+Sprint 3: [Link](https://github.com/Darkoyd/Ambrosiana/wiki/Sprint-3)
+
 Sprint 4:

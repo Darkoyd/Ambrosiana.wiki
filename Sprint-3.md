@@ -30,7 +30,7 @@ Currently every book thumbnail is being stored locally upon download from AWS S3
 ![image](https://github.com/user-attachments/assets/cbf5c052-299c-4d7e-b20e-c497f198f929)
 
 
-5. ECn Implementation:
+### 5. ECn Implementation:
 
 ![image](https://github.com/user-attachments/assets/697b99a4-01ba-4f5a-845f-a223fe68b188)
 
@@ -38,7 +38,7 @@ This function handles on load interaction of one of the screens. If initial netw
 Upon loading, in connection is lost, the state is collected and retried again when network is available.
 
 
-6. Caching Strategies and Context-Aware features:
+### 6. Caching Strategies and Context-Aware features:
 
 LRU Caching is used to keep the most used images in the application. These can be later retrieved again from S3 if needed.
 

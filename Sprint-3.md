@@ -16,10 +16,12 @@ How many new users are we getting per day?
 Every call to the backend is being handled asynchronously using AWS Amplify Coroutine support for Kotlin. Making the entire backend natively supported for coroutines for data fetching, file handling and data creation.
 
 ![image](https://github.com/user-attachments/assets/aef223c9-dfe9-440d-8669-c1b46ac89ff7)
+
 In this case, book fetching and analytics are being called from a child process, living in the viewModelScope, and as such, does not block the UI.
 
 As well as handling backend processes, concurrency is implemented for IO as well for image handling.
 ![image](https://github.com/user-attachments/assets/e98f7bd6-9edd-40ff-8bb5-fd0e55cbf797)
+
 In this case, local image fetching is done on a separate thread using the IO Dispatcher Android provides for IO operations.
 
 ### 4. Local storage:
@@ -36,7 +38,19 @@ This function handles on load interaction of one of the screens. If initial netw
 Upon loading, in connection is lost, the state is collected and retried again when network is available.
 
 
-6. Caching Strategies:
+6. Caching Strategies and Context-Aware features:
 
 LRU Caching is used to keep the most used images in the application. These can be later retrieved again from S3 if needed.
+
+Aside from local cache, the entire GraphQL database has a small, distributed network cache provided by AWS.
+![image](https://github.com/user-attachments/assets/9ce6138a-077a-45f9-b0bf-7e123253580a)
+
+This caches are located throughout several availability zones. Users are assigned a zone based on their location data provided by AWS's Amazon Location Services plugin for Kotlin.
+
+![image](https://github.com/user-attachments/assets/f2164e77-681f-44ed-815b-a02cee8eec79)
+
+
+
+
+
 
